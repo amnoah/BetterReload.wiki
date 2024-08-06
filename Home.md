@@ -31,6 +31,8 @@ For information on how to support the ReloadEvent, please check the [ReloadEvent
 
 For information on how to support the ReloadManager, please check the [ReloadManager Support wiki](https://github.com/amnoah/BetterReload/wiki/ReloadManager-Support).
 
+For a list of known supported plugins, please check the [Supported Plugins wiki](https://github.com/amnoah/BetterReload/wiki/Supported-Plugins).
+
 # Support
 
 For general support, please join my [Discord server](https://discord.gg/ey9uTg3hcy).
