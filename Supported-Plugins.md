@@ -1,0 +1,20 @@
+This is a list of plugins that include support for the ReloadEvent.
+
+If you would like your plugin added here, please create an issue with the label "Add Supported Plugin".
+
+# Plugins
+
+### AnimeBoard
+- Author: JustDoom, am noah
+- Version: 1.13.0+
+- Links: [GitHub](https://github.com/JustDoom/AnimeBoard) | [Modrinth](https://modrinth.com/plugin/animeboard) | [SpigotMC](https://www.spigotmc.org/resources/animeboard.87050/)
+
+### BetterDefusal
+- Author: am noah
+- Version: 1.0.0+
+- Links: [GitHub](https://github.com/amnoah/BetterDefusal) | [Modrinth](https://modrinth.com/plugin/betterdefusal) | [SpigotMC](https://www.spigotmc.org/resources/betterdefusal.114077/)
+
+### Better Messages
+- Author: JustDoom
+- Version: 3.3.0+
+- Links: [GitHub](https://github.com/JustDoom/Better-Messages) | [Modrinth](https://modrinth.com/plugin/bettermessages) | [SpigotMC](https://www.spigotmc.org/resources/better-messages.82830/)
