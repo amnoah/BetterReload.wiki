@@ -60,9 +60,9 @@ softdepend:
 
 When soft-depending, I'd recommend making sure that BetterReload is present before registering any listeners. This can be done like this:
 ```java
-        if (Bukkit.getPluginManager().getPlugin("BetterReload") != null)
-            // Register listener.
-        }
+if (Bukkit.getPluginManager().getPlugin("BetterReload") != null)
+    // Register listener.
+}
 ```
 
 # Step 3: Use the ReloadEvent
