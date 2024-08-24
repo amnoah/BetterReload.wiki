@@ -16,8 +16,8 @@ Then, inside of your Maven dependencies add the following:
 ```xml
 	<dependency>
 	    <groupId>com.github.amnoah.betterreload</groupId>
-	    <artifactId>BetterReload</artifactId>
-	    <version>Plugin-v1.3.2</version>
+	    <artifactId>plugin</artifactId>
+	    <version>v1.3.2</version>
 	    <scope>provided</scope>
 	</dependency>
 ```
@@ -33,7 +33,7 @@ Inside of your Gradle repositories add the following:
 Then, inside of your Gradle dependencies add the following:
 
 ```gradle
-	implementation 'com.github.amnoah:BetterReload:Plugin-v1.3.2'
+	implementation 'com.github.amnoah.betterreload:plugin:v1.3.2'
 ```
 
 # Step 2: Add to Plugin.yml
