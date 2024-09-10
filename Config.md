@@ -49,7 +49,11 @@ plugin-not-supported-message: '&b&lBR > &r&cCould not find a reload listener for
 
 # External Reload
 
-As of update 1.4.0, external reload capabilities have been added allowing any plugin with a reload command to be supported by the plugin. Here is how to set it up:
+As of update 1.4.0, external reload capabilities have been added allowing any plugin with a reload command to be supported by the plugin. 
+
+Keep in mind that the Bukkit command dispatcher executes the commands on the following tick, so the commands will be sent on the tick after the reload completes.
+
+Here is how to set it up:
 
 ## Step 1: Adding a plugin node
 
