@@ -47,33 +47,51 @@ Default:
 plugin-not-supported-message: '&b&lBR > &r&cCould not find a reload listener for &b%input%&c!'
 ```
 
-# Commands
+# External Reload
 
-When `/reload` is run without any parameters, BetterReload will also optionally run commands before and after the event is sent to plugins.
+As of update 1.4.0, external reload capabilities have been added allowing any plugin with a reload command to be supported by the plugin. Here is how to set it up:
 
-## Console Commands
+## Step 1: Adding a plugin node
 
-These are commands that will be sent when console runs the `/reload` command. 
+Under the `external` node, add a node for the plugin you wish to add the reload support for.
 
-These commands must start with either `PRE:` or `POST:`, occurring before and after the event is sent out respectively.
-
-Default:
+Example:
 ```yml
-console-commands:
-  - 'PRE:essentials reload'
-  - 'POST:say Reload finished!'
+external:
+  essentials:
 ```
-## Player Commands
 
-These are commands that will run when a player runs the `/reload` command. 
+## Step 2: Add a command node
 
-These commands must start with either `PRE:` or `POST:`, occurring before and after the event is sent out respectively.
+Add a command node underneath the plugin node you just added. It can be any name as long as it's one word.
 
-Next, these commands must include either `CONSOLE:` or `PLAYER:` to determine whether the command should be sent from console or from the player who initiated the reload respectively.
-
-Default:
+Example:
 ```yml
-player-commands:
-  - 'PRE:CONSOLE:essentials reload'
-  - 'POST:PLAYER:msg %ReloadCommandSender% it''s done!'
+external:
+  essentials:
+    reload:
+```
+
+## Step 3: Add command settings
+
+Under the command node, you must add two things: an executor node and a commands node.
+
+The executor node should have one of two values - `CONSOLE` or `SENDER`. If the value is CONSOLE, the following commands will be executed by console. If the value is SENDER, the following commands will be executed by whoever triggered the reload.
+
+The commands node should be a list of commands that should be executed. These should not include the /.
+
+Example:
+```yml
+external:
+  essentials:
+    reload:
+      executor: CONSOLE
+      commands:
+        - essentials reload
+        - bc Essentials was reloaded!
+    
+    message:
+      executor: SENDER
+      commands:
+        - say I triggered the essentials reload!
 ```
