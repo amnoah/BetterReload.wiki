@@ -1,7 +1,3 @@
-# NOTICE
-
-This page is currently outdated as of update 1.4.0. It will be updated once I have some time to do so.
-
 # Step 1: Adding the Maven/Gradle Dependency
 
 ### Using Maven
