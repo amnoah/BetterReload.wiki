@@ -17,7 +17,7 @@ If you would like your plugin added here, please create an issue with the label 
 ### Better Messages
 - Author: JustDoom
 - Version: 3.3.0+
-- Links: [GitHub](https://github.com/JustDoom/Better-Messages) | [Modrinth](https://modrinth.com/plugin/bettermessages) | [SpigotMC](https://www.spigotmc.org/resources/better-messages.82830/)
+- Links: [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/better-messages-custom-join-leave-messages-and) | [GitHub](https://github.com/JustDoom/Better-Messages) | [Hangar](https://hangar.papermc.io/JustDoom/BetterMessages) | [Modrinth](https://modrinth.com/plugin/bettermessages) | [SpigotMC](https://www.spigotmc.org/resources/better-messages.82830/)
 
 ### BetterScoreboard
 - Author: am noah
