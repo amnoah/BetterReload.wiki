@@ -7,6 +7,10 @@ BetterReload functions through the following commands:
 
 In legacy versions tab completion is only available through `/BetterReload` and `/BetterReload:reload` due to a lack of a pre-processing stage for tab completions. 
 
+# Permission
+
+Any player with the permission node `better.reload` will be able to execute the reload command.
+
 # Parameters
 
 ### No parameters
