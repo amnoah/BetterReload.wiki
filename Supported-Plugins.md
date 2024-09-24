@@ -14,6 +14,11 @@ If you would like your plugin added here, please create an issue with the label 
 - Version: 1.0.0+
 - Links: [GitHub](https://github.com/amnoah/BetterDefusal) | [Modrinth](https://modrinth.com/plugin/betterdefusal)
 
+### Better Keep Inventory
+- Author: JustDoom
+- Version: 1.0.3+
+- Links: [GitHub](https://github.com/JustDoom/BetterKeepInventory) | [Hangar](https://hangar.papermc.io/JustDoom/BetterKeepInventory) | [Modrinth](https://modrinth.com/plugin/better-keep-inventory) | [SpigotMC](https://www.spigotmc.org/resources/better-keep-inventory.93026/)
+
 ### Better Messages
 - Author: JustDoom
 - Version: 3.3.0+
