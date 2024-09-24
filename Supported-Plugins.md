@@ -26,5 +26,5 @@ If you would like your plugin added here, please create an issue with the label 
 
 ### TotemGuard
 - Author: Bram & OutDev
-- Version:
+- Version: 1.0.0+
 - Links: [GitHub](https://github.com/Bram1903/TotemGuard) | [Hangar](https://hangar.papermc.io/Bram/TotemGuard) | [Modrinth](https://modrinth.com/plugin/totemguard) | [SpigotMC](https://www.spigotmc.org/resources/totemguard.119385/) 
