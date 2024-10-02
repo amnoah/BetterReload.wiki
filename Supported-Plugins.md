@@ -9,6 +9,11 @@ If you would like your plugin added here, please create an issue with the label 
 - Version: 1.13.0+
 - Links: [GitHub](https://github.com/JustDoom/AnimeBoard) | [Modrinth](https://modrinth.com/plugin/animeboard) | [SpigotMC](https://www.spigotmc.org/resources/animeboard.87050/)
 
+### AntiHealthIndicator
+- Author: Bram
+- Version: Dev Builds
+- Links: [GitHub](https://github.com/Bram1903/AntiHealthIndicator) | [Hangar](https://hangar.papermc.io/Bram/AntiHealthIndicator) | [Modrinth](https://modrinth.com/plugin/antihealthindicator) | [SpigotMC](https://www.spigotmc.org/resources/antihealthindicator.114851/)
+
 ### BetterDefusal
 - Author: am noah
 - Version: 1.0.0+
